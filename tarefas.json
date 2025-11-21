@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "titulo": "Tarefa 1",
+        "descricao": "",
+        "prioridade": "ALTA",
+        "status": "FAZENDO",
+        "origem": "EMAIL",
+        "data_criacao": "2025-11-21T10:11:17",
+        "data_conclusao": null
+    }
+]
